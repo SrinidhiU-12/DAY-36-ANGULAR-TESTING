@@ -1,13 +1,13 @@
 {
   "name": "angular-testing-demo",
   "version": "0.0.0",
-  "scripts": {
-    "ng": "ng",
-    "start": "ng serve",
-    "build": "ng build",
-    "watch": "ng build --watch --configuration development",
-    "test": "ng test"
-  },
+ "scripts": {
+  "ng": "ng",
+  "start": "ng serve",
+  "build": "ng build",
+  "watch": "ng build --watch --configuration development",
+  "test": "ng test --watch=true --runner=karma"
+},
   "private": true,
   "packageManager": "npm@12.2.2",
   "dependencies": {
